@@ -1,0 +1,5 @@
+com\example\demo\BankApiApplicationTests.class
+com\example\demo\TransactionServiceTest.class
+com\example\demo\ManagerServiceTest.class
+com\example\demo\AccountServiceTest.class
+com\example\demo\CustomerServiceTest.class
